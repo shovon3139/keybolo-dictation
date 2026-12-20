@@ -137,7 +137,7 @@ fn core_ml_cleanup_loads_are_cpu_locked_on_both_platforms() {
     // or Core ML hardware. Accelerator correctness needs the real-model fixture.
     for source in [
         include_str!("../../../../cleanup_tagger.swift"),
-        include_str!("../../../../../ios/HEXMobile/CleanupV3/CleanupV3Engine.swift"),
+        include_str!("../../../../../tests/fixtures/cleanup-v3-engine.swift"),
     ] {
         let loads = source.matches("configuration.computeUnits =").count();
         assert_eq!(loads, 1);

@@ -550,7 +550,7 @@ const EXPECTED_DRIVER_BUNDLE_ID: &str = "anomaly.hex.microphone.driver";
 /// requires of `keybolo.app`, minus `notarized`, since notarization is the
 /// app's and a nested plug-in has no ticket of its own. The release build
 /// signs the driver with the same identity it signs `keybolo.app` with.
-const DRIVER_REQUIREMENT: &str = include_str!("../../app/driver-requirement.txt");
+const DRIVER_REQUIREMENT: &str = include_str!("../../resources/driver-requirement.txt");
 
 /// Fixed AppleScript for driver installation. Nothing from the machine is
 /// interpolated into the script: `osascript` receives the bundled `.driver`
@@ -1699,7 +1699,7 @@ mod tests {
 
     #[test]
     fn driver_plist_version_and_status_mismatch_are_detected() {
-        let plist = include_str!("../../macos/HexMicrophoneDriver/Info.plist");
+        let plist = include_str!("../../tests/fixtures/hex-microphone-driver-info.plist");
         assert_eq!(
             plist_string_value(plist, "CFBundleIdentifier").as_deref(),
             Some(EXPECTED_DRIVER_BUNDLE_ID)
@@ -1944,7 +1944,7 @@ mod tests {
             DRIVER_REQUIREMENT.contains(&format!("identifier \"{EXPECTED_DRIVER_BUNDLE_ID}\"")),
             "{DRIVER_REQUIREMENT}"
         );
-        let update = include_str!("../../app/update-requirement.txt");
+        let update = include_str!("../../resources/update-requirement.txt");
         assert_eq!(team_id(DRIVER_REQUIREMENT), team_id(update));
         assert_eq!(team_id(DRIVER_REQUIREMENT), Some("5NZ4Q7NXJ4"));
     }

@@ -18,7 +18,7 @@ pub(crate) use crate::control::cli::annotate_read::SKILL;
 
 /// The general keybolo skill: the guide the site serves at /hex/skill.md, so an
 /// agent that installs it and one that reads the page get the same words.
-pub(crate) const HEX_SKILL: &str = include_str!("../site/public/skill.md");
+pub(crate) const HEX_SKILL: &str = include_str!("../resources/skill.md");
 
 /// A skill keybolo ships: its folder under an agent's skills and its SKILL.md.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
