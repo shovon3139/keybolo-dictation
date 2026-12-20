@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!--
+    keybolo's tray mark as a symbolic icon: the microphone from the brand
+    logo, drawn in the panel's text color.
+
+    Plasma 6 loads this icon name with the panel's own palette and recolors it
+    through KDE's current-color-scheme stylesheet. GNOME's AppIndicator
+    extension and Waybar recolor it because its name ends in -symbolic, not
+    through that stylesheet. Hosts that do not recolor it show this default,
+    chosen like the tray pixmap from the desktop's color-scheme preference.
+
+    X-keybolo-Managed=true
+  -->
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#ffffff; }</style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M11 2.5h10a5 5 0 0 1 5 5v7a5 5 0 0 1-5 5H11a5 5 0 0 1-5-5v-7a5 5 0 0 1 5-5Z"/>
+  <path class="ColorScheme-Text" fill="currentColor" d="M8 12v4.5a8 8 0 0 0 16 0V12h-2.6v4.5a5.4 5.4 0 0 1-10.8 0V12Z"/>
+  <path class="ColorScheme-Text" fill="currentColor" d="M15 23h2v4h-2Z"/>
+  <path class="ColorScheme-Text" fill="currentColor" d="M7 30a9 4.5 0 0 1 18 0Z"/>
+</svg>
